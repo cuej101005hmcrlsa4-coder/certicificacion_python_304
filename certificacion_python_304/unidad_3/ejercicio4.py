@@ -1,0 +1,1 @@
+print("jorge",17,"aprobado",sep=",")S
